@@ -1,6 +1,21 @@
-Tracks
-Annotations
-Comments
-Upvotes
-Bonus: Tags
-Bonus: Search
+# 1. Hosting on Heroku (09/21/2020)
+# 2. New account creation, login, and guest/demo login (09/23/2020, 2 days)
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (creating annotations)
+# Tracks (09/24/2020)
+* Users can create tracks
+# Annotations (09/29/2020, 3 days)
+* Users can add annotations to tracks
+# Comments (09/30/2020)
+* Users can comment on tracks
+* Users can comment on annotations
+# Upvotes (10/2/2020, 2 days)
+* Users can upvote tracks
+* Users can upvote annotations
+* Users can upvote comments
+# Bonus: Tags
+* Users can tag other users in comments
+# Bonus: Search
+* Users can search for songs
+* Users can search for users
