@@ -10,10 +10,11 @@
 # Comments (09/30/2020)
 * Users can comment on tracks
 * Users can comment on annotations
-# Upvotes (10/2/2020, 2 days)
+# Upvotes (10/2/2020,  1.5days)
 * Users can upvote tracks
 * Users can upvote annotations
 * Users can upvote comments
+# 7. Production README (10/2/2020, 0.5 days)
 # Bonus: Tags
 * Users can tag other users in comments
 # Bonus: Search
