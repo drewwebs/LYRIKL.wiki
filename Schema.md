@@ -20,6 +20,10 @@
 | ID          | integer   | not null, primary key |
 | name        | string    | not null              |
 | description | text      | not null              |
+| user_id     | integer   | indexed               |
+
+`user_id` points to `users`
+index on `user_id, optional:true`
 
 # Songs
 | Column Name    | Data Type | Details                        |
@@ -65,8 +69,12 @@
 
 # Upvotes
 
-| Column Name   | Data Type | Details               |
-|---------------|-----------|-----------------------|
-| `ID`          | integer   | not null, primary key |
-| `upvoted_type`| string    | not null              |
-| `upvoted_id`  | integer   | not null, foreign key |
+| Column Name   | Data Type | Details                        |
+|---------------|-----------|--------------------------------|
+| `ID`          | integer   | not null, primary key          |
+| `upvoted_type`| string    | not null                       |
+| `upvoted_id`  | integer   | not null, indexed, foreign key |
+| `upvoter_id`  | integer   | not null, indexed, foreign key |
+
+* index on `upvoted_id`
+* index on `[:upvoted_id, :upvoted_type, :upvoter_id], unique:true`
