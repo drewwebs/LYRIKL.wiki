@@ -10,6 +10,31 @@
 | `created_at`     |    datetime  |   not null                    |
 | `updated_at`     |    datetime  |   not null                    |
 
+* Index on `username, unique:true`
+* Index on `email, unique:true`
+* index on `session_token, unique: true`
+
+# Artists
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| ID          | integer   | not null, primary key |
+| name        | string    | not null              |
+| description | text      | not null              |
+
+# Songs
+| Column Name    | Data Type | Details                        |
+|----------------|-----------|--------------------------------|
+| `ID`           | integer   | not null, primary key          |
+| `artist_id`    | integer   | not null, indexed, foreign key |
+| `uploader_id`  | integer   | not null, indexed, foreign key |
+| `lyrics`       | text      | not null                       |
+| `title`        | string    | not null                       |
+
+* index on `artist_id`
+* index on `uploader_id`
+* `artist_id` points to `artists`
+* `uploader_id` points to `users`
+
 # Annotations
 
 |  Column Name  | Data Type | Details                        |
@@ -17,16 +42,26 @@
 | `ID`          | integer   | not null, primary key          |
 | `body`        | text      | not null                       |
 | `author_id`   | integer   | not null, indexed, foreign key |
-| `song_id`     | integer   | not null, primary key          |
+| `song_id`     | integer   | not null, indexed, foreign key |
+
+* index on `author_id`
+* index on `song_id`
+* `author_id` references `users`
+* `song_id` references `songs`
 
 # Comments
 
-| Column Name   | Data Type | Details               |
-|---------------|-----------|-----------------------|
-| `ID`          | integer   | not null, primary key |
-| `body`        | text      | not null              |
-| `commenter_id`| integer   | not null              |
-| `song_id`     | integer   | not null              |
+| Column Name   | Data Type | Details                        |
+|---------------|-----------|--------------------------------|
+| `ID`          | integer   | not null, primary key          |
+| `body`        | text      | not null                       |
+| `commenter_id`| integer   | not null, indexed, foreign key |
+| `song_id`     | integer   | not null, indexed, foreign key |
+
+* index on `commenter_id`
+* index on `song_id`
+* `song_id` points to `songs`
+* `commenter_id` points to `users`
 
 # Upvotes
 
