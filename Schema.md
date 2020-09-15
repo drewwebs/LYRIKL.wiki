@@ -25,16 +25,29 @@
 `user_id` points to `users`
 index on `user_id, optional:true`
 
+# Albums
+| Column Name    | Data Type | Details                        |
+|----------------|-----------|--------------------------------|
+| `ID`           | integer   | not null, primary key          |
+| `title`        | string    | not null                       |
+| `desciption`   | text      | not null                       |
+| `year`         | integer   | not null                       |
+| `artist_id`    | integer   | not null, indexed, foreign key |
+| `uploader_id`  | integer   | not null, indexed, foreign key |
+
+
 # Songs
 | Column Name    | Data Type | Details                        |
 |----------------|-----------|--------------------------------|
 | `ID`           | integer   | not null, primary key          |
-| `artist_id`    | integer   | not null, indexed, foreign key |
-| `uploader_id`  | integer   | not null, indexed, foreign key |
 | `lyrics`       | text      | not null                       |
 | `title`        | string    | not null                       |
+| `primary tag`  | string    | not null
+| `album_id`     | integer   | not null, indexed, foreign key |
+| `uploader_id`  | integer   | not null, indexed, foreign key |
 
 * index on `artist_id`
+* index on `album_id, optional:true`
 * index on `uploader_id`
 * `artist_id` points to `artists`
 * `uploader_id` points to `users`
