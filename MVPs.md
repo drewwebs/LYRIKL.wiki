@@ -5,6 +5,8 @@
 * Users can't use certain features without logging in (creating annotations)
 # Tracks (09/24/2020)
 * Users can create tracks
+* Logged in users can view tracks
+* Non logged in users can view tracks
 # Annotations (09/29/2020, 3 days)
 * Users can add annotations to tracks
 # Comments (09/30/2020)
