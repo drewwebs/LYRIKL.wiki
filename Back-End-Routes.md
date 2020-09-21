@@ -17,9 +17,11 @@
 * `GET /api/annotations/:annotation_id/comments` - show's all of an annotation's comments
 * `PATCH /api/annotations/:annotation_id/comments` - renders a edit comment form for an annotation
 * `POST /api/annotations/:annotation_id/comments` - renders a new comment form for an annotation
+* `DELETE /api/songs/:annotation_id/comments` - delete's an annotation comment
 * `GET /api/songs/:song_id/comments` - show's all of a song's comments
 * `PATCH /api/songs/:song_id/comments` - renders a edit comment form for an song
 * `POST /api/songs/:song_id/comments` - renders a new comment form for an song
+* `DELETE /api/songs/:song_id/comments` - delete's a song comment
 
 # likes
 * `POST /api/annotations/:annotation_id/likes` - like an annotation
