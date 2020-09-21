@@ -6,13 +6,13 @@
         id: 1,
         name: "The Beatles",
         description: "The Beatles were an English rock band formed in Liverpool in 1960."
-        user_id: null
+        userId: null
       },
       2: {
         id: 2,
         name: "Cardi B",
         description: "Cardi B is an American rapper, songwriter, television personality, and actress."
-        user_id: 362
+        userId: 362
       },
     },
     albums: {
@@ -21,8 +21,7 @@
         title: "London Calling"
         description: "London Calling is the third studio album by English rock band the Clash."
         year: 1979
-        artist_id: 54
-        uploader_id: 23
+        artistId: 54
         songs: [674, 675, 676, 678, 679, 680, 681, 682, 683, 684, 685, 686]
       },
     },
@@ -31,17 +30,15 @@
         id: 281,
         title: "Crank Dat"
         description: "Crank Dat was the first rap song to hit 2,000,000 downloads online."
-        primary_tag: "Rap"
-        album_id: 54
-        uploader_id: 23
+        primaryTag: "Rap"
+        albumId: 54
       },
       543: {
         id: 543,
         title: "exile"
         description: "'exile' describes two ex-lovers seeing each other following a break-up"
-        primary_tag: "Pop"
-        album_id: null
-        uploader_id: 901
+        primaryTag: "Pop"
+        albumId: null
       },
     },
     users: {
@@ -65,16 +62,16 @@
       328091: {
         id: 328091,
         body: "There’s an interesting parallel to Swift’s August 2019 track 'Lover'",
-        author_id: 88
-        song_id: 543      
+        authorId: 88
+        songId: 543      
       },
     },
     comments: {
       947: {
         id: 947,
         body: "Could also be a reference to 'Begin Again'",
-        author_id: 90210
-        song_id: 543
+        authorId: 90210
+        songId: 543
       },
     },
 
