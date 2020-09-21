@@ -33,7 +33,6 @@ index on `user_id, optional:true`
 | `desciption`   | text      | not null                       |
 | `year`         | integer   | not null                       |
 | `artist_id`    | integer   | not null, indexed, foreign key |
-| `uploader_id`  | integer   | not null, indexed, foreign key |
 
 
 # Songs
@@ -44,7 +43,6 @@ index on `user_id, optional:true`
 | `title`        | string    | not null                       |
 | `primary tag`  | string    | not null
 | `album_id`     | integer   | not null, indexed, foreign key |
-| `uploader_id`  | integer   | not null, indexed, foreign key |
 
 * index on `artist_id`
 * index on `album_id, optional:true`
@@ -82,12 +80,12 @@ index on `user_id, optional:true`
 
 # Upvotes
 
-| Column Name   | Data Type | Details                        |
-|---------------|-----------|--------------------------------|
-| `ID`          | integer   | not null, primary key          |
-| `upvoted_type`| string    | not null                       |
-| `upvoted_id`  | integer   | not null, indexed, foreign key |
-| `upvoter_id`  | integer   | not null, indexed, foreign key |
+| Column Name    | Data Type | Details                        |
+|----------------|-----------|--------------------------------|
+| `ID`           | integer   | not null, primary key          |
+| `voteable_type`| string    | not null                       |
+| `voteable_id`  | integer   | not null, indexed, foreign key |
+| `upvoter_id`   | integer   | not null, indexed, foreign key |
 
 * index on `upvoted_id`
 * index on `[:upvoted_id, :upvoted_type, :upvoter_id], unique:true`
