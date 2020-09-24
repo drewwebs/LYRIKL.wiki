@@ -48,7 +48,6 @@ index on `user_id, optional:true`
 * index on `album_id, optional:true`
 * index on `uploader_id`
 * `artist_id` points to `artists`
-* `uploader_id` points to `users`
 
 # Annotations
 
